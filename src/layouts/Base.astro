@@ -27,14 +27,13 @@ const schema = {
     "@type": "PostalAddress",
     streetAddress: site.address.street,
     addressLocality: site.address.city,
-    addressRegion: site.address.region,
     postalCode: site.address.postal,
   },
 };
 const links = [
   { href: "/services", label: "Services" },
   { href: "/projects", label: "Projects" },
-  { href: "/areas", label: "Service areas" },
+  { href: "/areas", label: "Areas" },
   { href: "/about", label: "About" },
 ];
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
@@ -43,7 +42,7 @@ const tel = `tel:${site.phone.replace(/[^\d+]/g, "")}`;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -102,7 +101,7 @@ const tel = `tel:${site.phone.replace(/[^\d+]/g, "")}`;
       <div class="wrap cols">
         <div>
           <p class="fname">{site.name}</p>
-          <p class="meta-d">{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postal}</p>
+          <p class="meta-d">{site.address.street}<br />{site.address.city} {site.address.postal}</p>
           <p class="meta-d">{site.hours}</p>
         </div>
         <ul>
@@ -116,7 +115,7 @@ const tel = `tel:${site.phone.replace(/[^\d+]/g, "")}`;
         </ul>
       </div>
       <div class="wrap fine">
-        <p>Licensed, bonded and insured general contractor. License GC-000000 (placeholder). &copy; {new Date().getFullYear()} {site.name}</p>
+        <p>Fully insured builders. Federation of Master Builders member 000000 (placeholder). &copy; {new Date().getFullYear()} {site.name}</p>
       </div>
     </footer>
   </body>

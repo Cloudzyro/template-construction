@@ -1,33 +1,33 @@
 ---
 import Base from "../layouts/Base.astro";
 import { site, areas } from "../data/site";
-// Rough positions for the simple area map, in a 600 x 440 box with the shop in the middle.
+// Rough positions for the simple area map, in a 600 x 440 box with the yard in the middle.
 const pos: Record<string, [number, number]> = {
-  "Cedar Falls": [300, 220],
-  Waterloo: [372, 244],
-  Hudson: [330, 300],
-  Evansdale: [410, 268],
-  Janesville: [290, 130],
-  Denver: [380, 120],
-  Dike: [196, 252],
-  Waverly: [330, 70],
-  "La Porte City": [470, 338],
-  Reinbeck: [110, 330],
+  Bristol: [300, 220],
+  Bath: [430, 270],
+  Keynsham: [360, 250],
+  Portishead: [215, 150],
+  Clevedon: [160, 230],
+  Thornbury: [330, 90],
+  Yate: [410, 140],
+  Nailsea: [215, 262],
+  "Long Ashton": [262, 236],
+  "Chew Magna": [300, 330],
 };
 ---
 
-<Base title="Service areas" description={`Towns we build in around ${site.address.city}, ${site.address.region}.`}>
+<Base title="Areas we cover" description={`Towns we build in around ${site.address.city} and Bath.`}>
   <header class="page-head dark">
     <div class="wrap">
-      <h1>Service areas</h1>
-      <p class="dim">About 30 miles from the shop</p>
+      <h1>Areas we cover</h1>
+      <p class="dim">About 20 miles from the yard</p>
       <p class="lede">{areas.intro}</p>
     </div>
   </header>
   <section class="section">
     <div class="wrap grid">
       <figure>
-        <svg viewBox="0 0 600 440" role="img" aria-label={`Simple map of the towns we serve around ${site.address.city}, with a 30 mile ring around the shop`}>
+        <svg viewBox="0 0 600 440" role="img" aria-label={`Simple map of the towns we serve around ${site.address.city}, with a 20 mile ring around the yard`}>
           <rect width="600" height="440" rx="12" fill="#f8f7f5"></rect>
           <path d="M0 300 C120 270 200 320 300 280 C400 240 470 290 600 250" stroke="#b7c6cc" stroke-width="10" fill="none"></path>
           <path d="M60 0 L140 440 M0 180 L600 160 M460 0 L420 440" stroke="rgba(29,33,36,0.1)" stroke-width="2"></path>
@@ -44,9 +44,9 @@ const pos: Record<string, [number, number]> = {
               );
             })
           }
-          <text x="300" y="36" text-anchor="middle" font-size="12" fill="#676e74" font-family="Barlow, sans-serif">30 mi</text>
+          <text x="300" y="36" text-anchor="middle" font-size="12" fill="#676e74" font-family="Barlow, sans-serif">20 miles</text>
         </svg>
-        <figcaption class="meta">Not to scale. The square is our shop.</figcaption>
+        <figcaption class="meta">Not to scale. The square is our yard.</figcaption>
       </figure>
       <div>
         <h2>Towns we serve</h2>
@@ -55,7 +55,7 @@ const pos: Record<string, [number, number]> = {
             <li><span>{t.name}</span>{t.note && <span class="meta">{t.note}</span>}</li>
           ))}
         </ul>
-        <p>Don't see your town? <a href="/quote">Ask anyway</a>; for additions and new homes we often travel farther.</p>
+        <p>Don't see your town? <a href="/quote">Ask anyway</a>; for extensions and new homes we often travel further.</p>
       </div>
     </div>
   </section>

@@ -14,9 +14,9 @@ Slop level: light. Built against the signs from the start; the first render show
 
 ## Direction
 
-- Product: the site of a residential builder, so homeowners can see the work, trust the license and ask for a quote
+- Product: the site of a family building firm in Bristol, so homeowners can see the work, trust the accreditations and ask for a quote
 - Character: plain-spoken, sturdy, exact
-- World: a framing plan at the site trailer, steel tape, lumber stamps, safety yellow on a dark jobsite morning
+- World: a set of drawings in the site cabin, a steel tape, timber stamps, hi-vis yellow on a dark site morning
 - Moments: the hairline house frame in the hero with one yellow header beam; the before and after slider on each project
 - Signature: architectural dimension lines (tick ends and a measurement) under section headings only
 
@@ -30,3 +30,7 @@ Slop level: light. Built against the signs from the start; the first render show
 
 screenshot-2: A project page with the before and after slider
 screenshot-3: The quote request form
+
+## UK edition (17 December 2026)
+
+Rewritten for a British firm: Hollins Build, Bristol. UK English, pounds, extensions and loft conversions, building control and party wall notices, FMB membership and UK insurance in place of US licensing, Bristol and Bath towns on the area map, metric sizes.

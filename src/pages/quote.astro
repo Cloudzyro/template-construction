@@ -9,12 +9,12 @@ import { site, quoteForm, process } from "../data/site";
     <div class="wrap">
       <h1>Request a quote</h1>
       <p class="dim">Free site visit</p>
-      <p class="lede">A few details now saves a phone call later. We reply within two business days to set up a visit.</p>
+      <p class="lede">A few details now saves a phone call later. We reply within two working days to arrange a visit.</p>
     </div>
   </header>
   <section class="section">
     <div class="wrap grid">
-      <Form subject={`Quote request for ${site.name}`} button="Send request" success="Thanks. We'll call within two business days to set up a site visit.">
+      <Form subject={`Quote request for ${site.name}`} button="Send request" success="Thanks. We'll call within two working days to arrange a site visit.">
         <div class="field-row">
           <label class="field"><span>Your name</span><input name="name" autocomplete="name" required /></label>
           <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" required /></label>
